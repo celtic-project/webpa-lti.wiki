@@ -1,0 +1,1 @@
+The LTI Connector for WebPA 2+ module is written in PHP for use with WebPA 2.0.0.10 (or later). It uses the open source [PHP LTI class library](https://github.com/celtic-project/LTI-PHP) for handling the LTI-related communications.

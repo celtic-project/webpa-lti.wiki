@@ -10,3 +10,10 @@ The memberships service (including the groups enhancement) is also available for
 This plugin is written by Stephen P Vickers as part of the [JISC](http://www.jisc.ac.uk/)-funded [ceLTIc project](http://www.celtic-project.org/).
 
 Before downloading the application you can try it out by requesting a [free trial](http://www.spvsoftwareproducts.com/php/webpa-lti/) consumer key and secret which will be valid for 14 days.
+
+## Contents
+
+* [[System requirements]]
+* [[Installation]]
+* [[Usage]]
+* [[Version history]]
