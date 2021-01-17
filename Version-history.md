@@ -6,3 +6,4 @@
 |2.0.0 | 13 March 2019 | Updated to support LTI 3.1.0 class library<br>Added support for synchronising user and group data via Moodle and Canvas APIs |
 |2.0.01 | 31 March 2019 | Corrected serialisation of users to add/update on data sync<br>Added SQL for new LTI tables<br>Corrected typo in default autoload.php |
 |3.0.0 | 18 August 2020 | Updated to latest LTI class library which includes support for LTI 1.3 |
+|3.1.0 | 17 January 2021 | Fix platform name not displayed on deletion<br>Add support for WebPA 3.1.0<br>Add support for dynamic registration (based on implementation in Moodle 3.10 pending public release of the specification) |
