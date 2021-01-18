@@ -1,6 +1,6 @@
 A quick way to see how this module allows WebPA to be integrated with a learning environment is to watch the following screencast. Note that, whilst this uses Blackboard Learn 9 as the learning environment, the same integration is possible with any other which provides support for the unofficial extensions, this includes WebCT, Moodle and Sakai.
 
-* Movie illustration: [*An instructor's view of LTI*](http://www.spvsoftwareproducts.com/php/lti_tool_provider/media/ltix-instructor.swf) (10:46 minutes)
+* Movie illustration: [*An instructor's view of LTI*](http://www.spvsoftwareproducts.com/php/lti_tool_provider/media/ltix-instructor.mp4) (10:46 minutes)
 
 ## LTI 1.0/1.1/1.2/2.0 sources
 
@@ -96,4 +96,15 @@ The above styles will change the background colour of the header to orange with 
 
 Having a learning application hosted outside the learning environment introduces opportunities for users coming from different courses or learning environments to share the same module within WebPA. This is illustrated by the following screencast which shows how students from different contexts (which could be from different learning environments and/or different institutions) can be joined together to work on the same peer assessment exercise.
 
-* Movie illustration: [*Using LTI to allow student collaboration*](http://www.spvsoftwareproducts.com/php/lti_tool_provider/media/ltix-sharing.swf) (6:13 minutes)
+* Movie illustration: [*Using LTI to allow student collaboration*](http://www.spvsoftwareproducts.com/php/lti_tool_provider/media/ltix-sharing.mp4) (6:13 minutes)
+
+## Dynamic registration
+
+The exchange of details between a platform and a tool to establish an LTI 1.3 connection has the risk of human error, so a process of automatically registering a tool within a platform is available.  At the time of writing, this has only been implemented in Moodle 3.10 and the *saLTIre* test tool pending the public release of the specification.  The endpoint for registration messages is the same as used for other LTI messages (such as launch requests, see above).  By default a source will be created for the platform sending the request, but it will **not** be enabled.  This behaviour can be modified by the adding configuration settings to the `mod/lti/setting.php` file; for example:
+
+```
+define('AUTO_ENABLE', true);
+define('ENABLE_FOR_DAYS', 10);
+```
+
+Set the `AUTO_ENABLE` constant to `true` if you wish the platform to be automatically enabled.  Setting the `ENABLE_FOR_DAYS` constant to a positive integer will limit the period for which the platform is enabled.  Thus the above settings will cause platforms being registered to be enabled for the next 10 days, after which any connection requests will be declined unless it has been updated via the admin interface in WebPA.
